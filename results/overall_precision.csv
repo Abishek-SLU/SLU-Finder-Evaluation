@@ -1,0 +1,4 @@
+Algorithm,Precision_at_5
+Jaccard,0.14995
+Random,0.02637
+Weighted Jaccard,0.14833000000000002

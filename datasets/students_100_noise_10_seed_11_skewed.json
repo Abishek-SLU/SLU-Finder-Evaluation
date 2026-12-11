@@ -1,0 +1,2060 @@
+[
+    {
+        "studentId": "student_0001",
+        "group": "Technology",
+        "interests": [
+            "Cybersecurity",
+            "Machine Learning",
+            "Coding",
+            "Data Science",
+            "Basketball",
+            "Web Development",
+            "AI"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "Coding",
+            "Data Science",
+            "Basketball",
+            "Web Development",
+            "AI"
+        ],
+        "hiddenInterests": [
+            "Cybersecurity"
+        ]
+    },
+    {
+        "studentId": "student_0002",
+        "group": "Sports",
+        "interests": [
+            "Swimming",
+            "Football",
+            "Hiking",
+            "Basketball",
+            "Music"
+        ],
+        "visibleInterests": [
+            "Football",
+            "Hiking",
+            "Basketball",
+            "Music"
+        ],
+        "hiddenInterests": [
+            "Swimming"
+        ]
+    },
+    {
+        "studentId": "student_0003",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "Hiking",
+            "Machine Learning",
+            "AI"
+        ],
+        "visibleInterests": [
+            "Hiking",
+            "Machine Learning",
+            "AI"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0004",
+        "group": "Technology",
+        "interests": [
+            "Web Development",
+            "Cloud Computing",
+            "Data Science"
+        ],
+        "visibleInterests": [
+            "Cloud Computing",
+            "Data Science"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    },
+    {
+        "studentId": "student_0005",
+        "group": "Technology",
+        "interests": [
+            "Drawing",
+            "Cybersecurity",
+            "Machine Learning"
+        ],
+        "visibleInterests": [
+            "Cybersecurity",
+            "Machine Learning"
+        ],
+        "hiddenInterests": [
+            "Drawing"
+        ]
+    },
+    {
+        "studentId": "student_0006",
+        "group": "Technology",
+        "interests": [
+            "Cloud Computing",
+            "Cybersecurity",
+            "Data Science",
+            "AI"
+        ],
+        "visibleInterests": [
+            "Cybersecurity",
+            "Data Science",
+            "AI"
+        ],
+        "hiddenInterests": [
+            "Cloud Computing"
+        ]
+    },
+    {
+        "studentId": "student_0007",
+        "group": "Technology",
+        "interests": [
+            "Web Development",
+            "AI",
+            "Cybersecurity",
+            "Travel",
+            "Cloud Computing",
+            "Machine Learning",
+            "Robotics"
+        ],
+        "visibleInterests": [
+            "AI",
+            "Cybersecurity",
+            "Travel",
+            "Cloud Computing",
+            "Machine Learning",
+            "Robotics"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    },
+    {
+        "studentId": "student_0008",
+        "group": "Arts",
+        "interests": [
+            "Dancing",
+            "Writing",
+            "Singing",
+            "Design"
+        ],
+        "visibleInterests": [
+            "Writing",
+            "Singing",
+            "Design"
+        ],
+        "hiddenInterests": [
+            "Dancing"
+        ]
+    },
+    {
+        "studentId": "student_0009",
+        "group": "Arts",
+        "interests": [
+            "Drawing",
+            "Photography",
+            "Singing",
+            "Dancing",
+            "Music",
+            "Gaming",
+            "Design"
+        ],
+        "visibleInterests": [
+            "Photography",
+            "Singing",
+            "Dancing",
+            "Music",
+            "Gaming",
+            "Design"
+        ],
+        "hiddenInterests": [
+            "Drawing"
+        ]
+    },
+    {
+        "studentId": "student_0010",
+        "group": "Lifestyle",
+        "interests": [
+            "Reading",
+            "Travel",
+            "Entrepreneurship",
+            "Gaming"
+        ],
+        "visibleInterests": [
+            "Travel",
+            "Entrepreneurship",
+            "Gaming"
+        ],
+        "hiddenInterests": [
+            "Reading"
+        ]
+    },
+    {
+        "studentId": "student_0011",
+        "group": "Technology",
+        "interests": [
+            "Cloud Computing",
+            "Robotics",
+            "Music",
+            "Cybersecurity",
+            "Machine Learning",
+            "AI"
+        ],
+        "visibleInterests": [
+            "Robotics",
+            "Music",
+            "Cybersecurity",
+            "Machine Learning",
+            "AI"
+        ],
+        "hiddenInterests": [
+            "Cloud Computing"
+        ]
+    },
+    {
+        "studentId": "student_0012",
+        "group": "Lifestyle",
+        "interests": [
+            "Entrepreneurship",
+            "Chess",
+            "Travel",
+            "Movies",
+            "Cooking",
+            "Volunteering",
+            "Reading",
+            "Gaming"
+        ],
+        "visibleInterests": [
+            "Chess",
+            "Travel",
+            "Movies",
+            "Cooking",
+            "Volunteering",
+            "Reading",
+            "Gaming"
+        ],
+        "hiddenInterests": [
+            "Entrepreneurship"
+        ]
+    },
+    {
+        "studentId": "student_0013",
+        "group": "Sports",
+        "interests": [
+            "Basketball",
+            "Cricket",
+            "Football",
+            "Hiking",
+            "Yoga"
+        ],
+        "visibleInterests": [
+            "Cricket",
+            "Football",
+            "Hiking",
+            "Yoga"
+        ],
+        "hiddenInterests": [
+            "Basketball"
+        ]
+    },
+    {
+        "studentId": "student_0014",
+        "group": "Sports",
+        "interests": [
+            "Fitness",
+            "Travel",
+            "Hiking",
+            "Football",
+            "Singing",
+            "Basketball",
+            "Cricket"
+        ],
+        "visibleInterests": [
+            "Travel",
+            "Hiking",
+            "Football",
+            "Singing",
+            "Basketball",
+            "Cricket"
+        ],
+        "hiddenInterests": [
+            "Fitness"
+        ]
+    },
+    {
+        "studentId": "student_0015",
+        "group": "Lifestyle",
+        "interests": [
+            "Movies",
+            "Gaming",
+            "Volunteering",
+            "Chess",
+            "Cooking",
+            "Reading",
+            "Entrepreneurship",
+            "Writing"
+        ],
+        "visibleInterests": [
+            "Gaming",
+            "Volunteering",
+            "Chess",
+            "Cooking",
+            "Reading",
+            "Entrepreneurship",
+            "Writing"
+        ],
+        "hiddenInterests": [
+            "Movies"
+        ]
+    },
+    {
+        "studentId": "student_0016",
+        "group": "Technology",
+        "interests": [
+            "Cybersecurity",
+            "AI",
+            "Robotics",
+            "Swimming",
+            "Cloud Computing",
+            "Machine Learning"
+        ],
+        "visibleInterests": [
+            "AI",
+            "Robotics",
+            "Swimming",
+            "Cloud Computing",
+            "Machine Learning"
+        ],
+        "hiddenInterests": [
+            "Cybersecurity"
+        ]
+    },
+    {
+        "studentId": "student_0017",
+        "group": "Sports",
+        "interests": [
+            "Gaming",
+            "Yoga",
+            "Fitness",
+            "Basketball",
+            "Hiking",
+            "Swimming"
+        ],
+        "visibleInterests": [
+            "Yoga",
+            "Fitness",
+            "Basketball",
+            "Hiking",
+            "Swimming"
+        ],
+        "hiddenInterests": [
+            "Gaming"
+        ]
+    },
+    {
+        "studentId": "student_0018",
+        "group": "Sports",
+        "interests": [
+            "Swimming",
+            "Hiking",
+            "Basketball"
+        ],
+        "visibleInterests": [
+            "Hiking",
+            "Basketball"
+        ],
+        "hiddenInterests": [
+            "Swimming"
+        ]
+    },
+    {
+        "studentId": "student_0019",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Travel",
+            "Cybersecurity",
+            "AI",
+            "Coding"
+        ],
+        "visibleInterests": [
+            "Travel",
+            "Cybersecurity",
+            "AI",
+            "Coding"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0020",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "Cloud Computing",
+            "Cybersecurity",
+            "Coding",
+            "Machine Learning"
+        ],
+        "visibleInterests": [
+            "Cloud Computing",
+            "Cybersecurity",
+            "Coding",
+            "Machine Learning"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0021",
+        "group": "Sports",
+        "interests": [
+            "Yoga",
+            "Football",
+            "Basketball",
+            "Cooking",
+            "Hiking",
+            "Fitness",
+            "Swimming"
+        ],
+        "visibleInterests": [
+            "Football",
+            "Basketball",
+            "Cooking",
+            "Hiking",
+            "Fitness",
+            "Swimming"
+        ],
+        "hiddenInterests": [
+            "Yoga"
+        ]
+    },
+    {
+        "studentId": "student_0022",
+        "group": "Technology",
+        "interests": [
+            "Coding",
+            "Cloud Computing",
+            "Cybersecurity"
+        ],
+        "visibleInterests": [
+            "Cloud Computing",
+            "Cybersecurity"
+        ],
+        "hiddenInterests": [
+            "Coding"
+        ]
+    },
+    {
+        "studentId": "student_0023",
+        "group": "Sports",
+        "interests": [
+            "Fitness",
+            "Swimming",
+            "Basketball",
+            "Reading"
+        ],
+        "visibleInterests": [
+            "Swimming",
+            "Basketball",
+            "Reading"
+        ],
+        "hiddenInterests": [
+            "Fitness"
+        ]
+    },
+    {
+        "studentId": "student_0024",
+        "group": "Arts",
+        "interests": [
+            "Drawing",
+            "Dancing",
+            "Singing",
+            "Writing"
+        ],
+        "visibleInterests": [
+            "Dancing",
+            "Singing",
+            "Writing"
+        ],
+        "hiddenInterests": [
+            "Drawing"
+        ]
+    },
+    {
+        "studentId": "student_0025",
+        "group": "Sports",
+        "interests": [
+            "Yoga",
+            "Cricket",
+            "Basketball",
+            "Swimming",
+            "Hiking"
+        ],
+        "visibleInterests": [
+            "Cricket",
+            "Basketball",
+            "Swimming",
+            "Hiking"
+        ],
+        "hiddenInterests": [
+            "Yoga"
+        ]
+    },
+    {
+        "studentId": "student_0026",
+        "group": "Technology",
+        "interests": [
+            "AI",
+            "Machine Learning",
+            "Swimming",
+            "Fitness"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "Swimming",
+            "Fitness"
+        ],
+        "hiddenInterests": [
+            "AI"
+        ]
+    },
+    {
+        "studentId": "student_0027",
+        "group": "Technology",
+        "interests": [
+            "Cloud Computing",
+            "Football",
+            "Coding",
+            "Cybersecurity",
+            "AI",
+            "Robotics",
+            "Data Science",
+            "Machine Learning"
+        ],
+        "visibleInterests": [
+            "Football",
+            "Coding",
+            "Cybersecurity",
+            "AI",
+            "Robotics",
+            "Data Science",
+            "Machine Learning"
+        ],
+        "hiddenInterests": [
+            "Cloud Computing"
+        ]
+    },
+    {
+        "studentId": "student_0028",
+        "group": "Sports",
+        "interests": [
+            "Cricket",
+            "Fitness",
+            "Photography",
+            "Yoga",
+            "Swimming",
+            "Hiking",
+            "Basketball",
+            "Football"
+        ],
+        "visibleInterests": [
+            "Fitness",
+            "Photography",
+            "Yoga",
+            "Swimming",
+            "Hiking",
+            "Basketball",
+            "Football"
+        ],
+        "hiddenInterests": [
+            "Cricket"
+        ]
+    },
+    {
+        "studentId": "student_0029",
+        "group": "Sports",
+        "interests": [
+            "Dancing",
+            "Basketball",
+            "Football"
+        ],
+        "visibleInterests": [
+            "Basketball",
+            "Football"
+        ],
+        "hiddenInterests": [
+            "Dancing"
+        ]
+    },
+    {
+        "studentId": "student_0030",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Robotics",
+            "Cloud Computing",
+            "Cybersecurity",
+            "Data Science",
+            "Web Development"
+        ],
+        "visibleInterests": [
+            "Robotics",
+            "Cloud Computing",
+            "Cybersecurity",
+            "Data Science",
+            "Web Development"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0031",
+        "group": "Sports",
+        "interests": [
+            "Gaming",
+            "Cricket",
+            "Basketball",
+            "Hiking",
+            "Fitness",
+            "Swimming",
+            "Yoga",
+            "Football"
+        ],
+        "visibleInterests": [
+            "Cricket",
+            "Basketball",
+            "Hiking",
+            "Fitness",
+            "Swimming",
+            "Yoga",
+            "Football"
+        ],
+        "hiddenInterests": [
+            "Gaming"
+        ]
+    },
+    {
+        "studentId": "student_0032",
+        "group": "Technology",
+        "interests": [
+            "Robotics",
+            "Cybersecurity",
+            "Coding",
+            "Cooking",
+            "AI",
+            "Data Science",
+            "Machine Learning"
+        ],
+        "visibleInterests": [
+            "Cybersecurity",
+            "Coding",
+            "Cooking",
+            "AI",
+            "Data Science",
+            "Machine Learning"
+        ],
+        "hiddenInterests": [
+            "Robotics"
+        ]
+    },
+    {
+        "studentId": "student_0033",
+        "group": "Technology",
+        "interests": [
+            "Cloud Computing",
+            "Coding",
+            "Machine Learning",
+            "Robotics"
+        ],
+        "visibleInterests": [
+            "Coding",
+            "Machine Learning",
+            "Robotics"
+        ],
+        "hiddenInterests": [
+            "Cloud Computing"
+        ]
+    },
+    {
+        "studentId": "student_0034",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "Web Development",
+            "Singing",
+            "Robotics"
+        ],
+        "visibleInterests": [
+            "Web Development",
+            "Singing",
+            "Robotics"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0035",
+        "group": "Sports",
+        "interests": [
+            "Football",
+            "Drawing",
+            "Swimming",
+            "Yoga",
+            "Basketball",
+            "Machine Learning",
+            "Fitness"
+        ],
+        "visibleInterests": [
+            "Drawing",
+            "Swimming",
+            "Yoga",
+            "Basketball",
+            "Machine Learning",
+            "Fitness"
+        ],
+        "hiddenInterests": [
+            "Football"
+        ]
+    },
+    {
+        "studentId": "student_0036",
+        "group": "Sports",
+        "interests": [
+            "Basketball",
+            "Cricket",
+            "Cloud Computing",
+            "Yoga",
+            "Hiking"
+        ],
+        "visibleInterests": [
+            "Cricket",
+            "Cloud Computing",
+            "Yoga",
+            "Hiking"
+        ],
+        "hiddenInterests": [
+            "Basketball"
+        ]
+    },
+    {
+        "studentId": "student_0037",
+        "group": "Arts",
+        "interests": [
+            "Drawing",
+            "Design",
+            "Writing",
+            "Music",
+            "Dancing"
+        ],
+        "visibleInterests": [
+            "Design",
+            "Writing",
+            "Music",
+            "Dancing"
+        ],
+        "hiddenInterests": [
+            "Drawing"
+        ]
+    },
+    {
+        "studentId": "student_0038",
+        "group": "Lifestyle",
+        "interests": [
+            "Volunteering",
+            "Cooking",
+            "Movies",
+            "Reading",
+            "Travel",
+            "Gaming",
+            "Chess",
+            "Fitness"
+        ],
+        "visibleInterests": [
+            "Cooking",
+            "Movies",
+            "Reading",
+            "Travel",
+            "Gaming",
+            "Chess",
+            "Fitness"
+        ],
+        "hiddenInterests": [
+            "Volunteering"
+        ]
+    },
+    {
+        "studentId": "student_0039",
+        "group": "Technology",
+        "interests": [
+            "Robotics",
+            "Web Development",
+            "Coding",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "Web Development",
+            "Coding",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Robotics"
+        ]
+    },
+    {
+        "studentId": "student_0040",
+        "group": "Technology",
+        "interests": [
+            "Web Development",
+            "Data Science",
+            "Cloud Computing",
+            "AI"
+        ],
+        "visibleInterests": [
+            "Data Science",
+            "Cloud Computing",
+            "AI"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    },
+    {
+        "studentId": "student_0041",
+        "group": "Technology",
+        "interests": [
+            "Robotics",
+            "AI",
+            "Cybersecurity",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "AI",
+            "Cybersecurity",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Robotics"
+        ]
+    },
+    {
+        "studentId": "student_0042",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Coding",
+            "Volunteering",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "Coding",
+            "Volunteering",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0043",
+        "group": "Technology",
+        "interests": [
+            "Cybersecurity",
+            "Singing",
+            "Cloud Computing",
+            "AI",
+            "Machine Learning",
+            "Coding",
+            "Data Science",
+            "Basketball"
+        ],
+        "visibleInterests": [
+            "Singing",
+            "Cloud Computing",
+            "AI",
+            "Machine Learning",
+            "Coding",
+            "Data Science",
+            "Basketball"
+        ],
+        "hiddenInterests": [
+            "Cybersecurity"
+        ]
+    },
+    {
+        "studentId": "student_0044",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "AI",
+            "Coding",
+            "Web Development",
+            "Cybersecurity",
+            "Machine Learning"
+        ],
+        "visibleInterests": [
+            "AI",
+            "Coding",
+            "Web Development",
+            "Cybersecurity",
+            "Machine Learning"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0045",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "Machine Learning",
+            "Robotics",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "Robotics",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0046",
+        "group": "Sports",
+        "interests": [
+            "Football",
+            "Hiking",
+            "Yoga",
+            "Cricket"
+        ],
+        "visibleInterests": [
+            "Hiking",
+            "Yoga",
+            "Cricket"
+        ],
+        "hiddenInterests": [
+            "Football"
+        ]
+    },
+    {
+        "studentId": "student_0047",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "Robotics",
+            "Cybersecurity"
+        ],
+        "visibleInterests": [
+            "Robotics",
+            "Cybersecurity"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0048",
+        "group": "Technology",
+        "interests": [
+            "Coding",
+            "Machine Learning",
+            "Robotics",
+            "Data Science"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "Robotics",
+            "Data Science"
+        ],
+        "hiddenInterests": [
+            "Coding"
+        ]
+    },
+    {
+        "studentId": "student_0049",
+        "group": "Sports",
+        "interests": [
+            "Football",
+            "Yoga",
+            "Cricket",
+            "Basketball",
+            "Fitness"
+        ],
+        "visibleInterests": [
+            "Yoga",
+            "Cricket",
+            "Basketball",
+            "Fitness"
+        ],
+        "hiddenInterests": [
+            "Football"
+        ]
+    },
+    {
+        "studentId": "student_0050",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Cybersecurity",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "Cybersecurity",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0051",
+        "group": "Sports",
+        "interests": [
+            "Fitness",
+            "Basketball",
+            "Cricket"
+        ],
+        "visibleInterests": [
+            "Basketball",
+            "Cricket"
+        ],
+        "hiddenInterests": [
+            "Fitness"
+        ]
+    },
+    {
+        "studentId": "student_0052",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Cybersecurity",
+            "Data Science",
+            "Coding",
+            "Robotics",
+            "Photography",
+            "AI"
+        ],
+        "visibleInterests": [
+            "Cybersecurity",
+            "Data Science",
+            "Coding",
+            "Robotics",
+            "Photography",
+            "AI"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0053",
+        "group": "Sports",
+        "interests": [
+            "Cricket",
+            "Yoga",
+            "Hiking",
+            "Basketball",
+            "Swimming",
+            "Fitness"
+        ],
+        "visibleInterests": [
+            "Yoga",
+            "Hiking",
+            "Basketball",
+            "Swimming",
+            "Fitness"
+        ],
+        "hiddenInterests": [
+            "Cricket"
+        ]
+    },
+    {
+        "studentId": "student_0054",
+        "group": "Arts",
+        "interests": [
+            "Design",
+            "Drawing",
+            "Singing",
+            "Music"
+        ],
+        "visibleInterests": [
+            "Drawing",
+            "Singing",
+            "Music"
+        ],
+        "hiddenInterests": [
+            "Design"
+        ]
+    },
+    {
+        "studentId": "student_0055",
+        "group": "Sports",
+        "interests": [
+            "Football",
+            "Fitness",
+            "Cricket",
+            "Yoga"
+        ],
+        "visibleInterests": [
+            "Fitness",
+            "Cricket",
+            "Yoga"
+        ],
+        "hiddenInterests": [
+            "Football"
+        ]
+    },
+    {
+        "studentId": "student_0056",
+        "group": "Technology",
+        "interests": [
+            "Coding",
+            "Web Development",
+            "Data Science",
+            "Entrepreneurship",
+            "Photography"
+        ],
+        "visibleInterests": [
+            "Web Development",
+            "Data Science",
+            "Entrepreneurship",
+            "Photography"
+        ],
+        "hiddenInterests": [
+            "Coding"
+        ]
+    },
+    {
+        "studentId": "student_0057",
+        "group": "Technology",
+        "interests": [
+            "Coding",
+            "Web Development",
+            "Robotics",
+            "Cloud Computing",
+            "AI",
+            "Cybersecurity"
+        ],
+        "visibleInterests": [
+            "Web Development",
+            "Robotics",
+            "Cloud Computing",
+            "AI",
+            "Cybersecurity"
+        ],
+        "hiddenInterests": [
+            "Coding"
+        ]
+    },
+    {
+        "studentId": "student_0058",
+        "group": "Technology",
+        "interests": [
+            "Entrepreneurship",
+            "Data Science",
+            "Machine Learning",
+            "Cybersecurity",
+            "Robotics",
+            "Cloud Computing",
+            "AI",
+            "Web Development"
+        ],
+        "visibleInterests": [
+            "Data Science",
+            "Machine Learning",
+            "Cybersecurity",
+            "Robotics",
+            "Cloud Computing",
+            "AI",
+            "Web Development"
+        ],
+        "hiddenInterests": [
+            "Entrepreneurship"
+        ]
+    },
+    {
+        "studentId": "student_0059",
+        "group": "Sports",
+        "interests": [
+            "Yoga",
+            "Web Development",
+            "Basketball",
+            "Fitness",
+            "Cricket",
+            "Football",
+            "Hiking"
+        ],
+        "visibleInterests": [
+            "Web Development",
+            "Basketball",
+            "Fitness",
+            "Cricket",
+            "Football",
+            "Hiking"
+        ],
+        "hiddenInterests": [
+            "Yoga"
+        ]
+    },
+    {
+        "studentId": "student_0060",
+        "group": "Sports",
+        "interests": [
+            "Reading",
+            "Fitness",
+            "Yoga",
+            "Cricket",
+            "Hiking",
+            "Football"
+        ],
+        "visibleInterests": [
+            "Fitness",
+            "Yoga",
+            "Cricket",
+            "Hiking",
+            "Football"
+        ],
+        "hiddenInterests": [
+            "Reading"
+        ]
+    },
+    {
+        "studentId": "student_0061",
+        "group": "Arts",
+        "interests": [
+            "Design",
+            "Photography",
+            "Drawing",
+            "Writing",
+            "Dancing",
+            "Singing",
+            "Machine Learning",
+            "Music"
+        ],
+        "visibleInterests": [
+            "Photography",
+            "Drawing",
+            "Writing",
+            "Dancing",
+            "Singing",
+            "Machine Learning",
+            "Music"
+        ],
+        "hiddenInterests": [
+            "Design"
+        ]
+    },
+    {
+        "studentId": "student_0062",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Web Development",
+            "Robotics"
+        ],
+        "visibleInterests": [
+            "Web Development",
+            "Robotics"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0063",
+        "group": "Lifestyle",
+        "interests": [
+            "Cooking",
+            "Entrepreneurship",
+            "Gaming",
+            "Chess",
+            "Movies",
+            "Reading",
+            "Data Science"
+        ],
+        "visibleInterests": [
+            "Entrepreneurship",
+            "Gaming",
+            "Chess",
+            "Movies",
+            "Reading",
+            "Data Science"
+        ],
+        "hiddenInterests": [
+            "Cooking"
+        ]
+    },
+    {
+        "studentId": "student_0064",
+        "group": "Sports",
+        "interests": [
+            "Yoga",
+            "Swimming",
+            "Travel",
+            "Hiking",
+            "Football",
+            "Cricket",
+            "Basketball"
+        ],
+        "visibleInterests": [
+            "Swimming",
+            "Travel",
+            "Hiking",
+            "Football",
+            "Cricket",
+            "Basketball"
+        ],
+        "hiddenInterests": [
+            "Yoga"
+        ]
+    },
+    {
+        "studentId": "student_0065",
+        "group": "Sports",
+        "interests": [
+            "Fitness",
+            "Football",
+            "Yoga",
+            "Swimming"
+        ],
+        "visibleInterests": [
+            "Football",
+            "Yoga",
+            "Swimming"
+        ],
+        "hiddenInterests": [
+            "Fitness"
+        ]
+    },
+    {
+        "studentId": "student_0066",
+        "group": "Technology",
+        "interests": [
+            "Web Development",
+            "AI",
+            "Machine Learning",
+            "Coding",
+            "Robotics",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "AI",
+            "Machine Learning",
+            "Coding",
+            "Robotics",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    },
+    {
+        "studentId": "student_0067",
+        "group": "Lifestyle",
+        "interests": [
+            "Entrepreneurship",
+            "Yoga",
+            "Chess",
+            "Volunteering",
+            "Dancing"
+        ],
+        "visibleInterests": [
+            "Yoga",
+            "Chess",
+            "Volunteering",
+            "Dancing"
+        ],
+        "hiddenInterests": [
+            "Entrepreneurship"
+        ]
+    },
+    {
+        "studentId": "student_0068",
+        "group": "Sports",
+        "interests": [
+            "Swimming",
+            "Cricket",
+            "Basketball",
+            "Yoga"
+        ],
+        "visibleInterests": [
+            "Cricket",
+            "Basketball",
+            "Yoga"
+        ],
+        "hiddenInterests": [
+            "Swimming"
+        ]
+    },
+    {
+        "studentId": "student_0069",
+        "group": "Lifestyle",
+        "interests": [
+            "Chess",
+            "Cooking",
+            "Fitness",
+            "Travel",
+            "Gaming",
+            "Volunteering"
+        ],
+        "visibleInterests": [
+            "Cooking",
+            "Fitness",
+            "Travel",
+            "Gaming",
+            "Volunteering"
+        ],
+        "hiddenInterests": [
+            "Chess"
+        ]
+    },
+    {
+        "studentId": "student_0070",
+        "group": "Lifestyle",
+        "interests": [
+            "Chess",
+            "Volunteering",
+            "Data Science",
+            "Travel",
+            "Entrepreneurship"
+        ],
+        "visibleInterests": [
+            "Volunteering",
+            "Data Science",
+            "Travel",
+            "Entrepreneurship"
+        ],
+        "hiddenInterests": [
+            "Chess"
+        ]
+    },
+    {
+        "studentId": "student_0071",
+        "group": "Lifestyle",
+        "interests": [
+            "Reading",
+            "Movies",
+            "Volunteering",
+            "Chess"
+        ],
+        "visibleInterests": [
+            "Movies",
+            "Volunteering",
+            "Chess"
+        ],
+        "hiddenInterests": [
+            "Reading"
+        ]
+    },
+    {
+        "studentId": "student_0072",
+        "group": "Arts",
+        "interests": [
+            "Dancing",
+            "Photography",
+            "Music",
+            "Drawing",
+            "Singing",
+            "Design",
+            "Writing"
+        ],
+        "visibleInterests": [
+            "Photography",
+            "Music",
+            "Drawing",
+            "Singing",
+            "Design",
+            "Writing"
+        ],
+        "hiddenInterests": [
+            "Dancing"
+        ]
+    },
+    {
+        "studentId": "student_0073",
+        "group": "Arts",
+        "interests": [
+            "Photography",
+            "Design",
+            "Writing",
+            "Music",
+            "Dancing"
+        ],
+        "visibleInterests": [
+            "Design",
+            "Writing",
+            "Music",
+            "Dancing"
+        ],
+        "hiddenInterests": [
+            "Photography"
+        ]
+    },
+    {
+        "studentId": "student_0074",
+        "group": "Sports",
+        "interests": [
+            "Hiking",
+            "Yoga",
+            "Football",
+            "Swimming",
+            "Basketball",
+            "Data Science",
+            "Fitness",
+            "Cricket"
+        ],
+        "visibleInterests": [
+            "Yoga",
+            "Football",
+            "Swimming",
+            "Basketball",
+            "Data Science",
+            "Fitness",
+            "Cricket"
+        ],
+        "hiddenInterests": [
+            "Hiking"
+        ]
+    },
+    {
+        "studentId": "student_0075",
+        "group": "Technology",
+        "interests": [
+            "Web Development",
+            "Robotics",
+            "Machine Learning",
+            "Cybersecurity",
+            "Data Science",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "Robotics",
+            "Machine Learning",
+            "Cybersecurity",
+            "Data Science",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    },
+    {
+        "studentId": "student_0076",
+        "group": "Technology",
+        "interests": [
+            "Cooking",
+            "Cloud Computing",
+            "Entrepreneurship",
+            "Cybersecurity"
+        ],
+        "visibleInterests": [
+            "Cloud Computing",
+            "Entrepreneurship",
+            "Cybersecurity"
+        ],
+        "hiddenInterests": [
+            "Cooking"
+        ]
+    },
+    {
+        "studentId": "student_0077",
+        "group": "Technology",
+        "interests": [
+            "Web Development",
+            "Coding",
+            "Data Science",
+            "AI",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "Coding",
+            "Data Science",
+            "AI",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    },
+    {
+        "studentId": "student_0078",
+        "group": "Sports",
+        "interests": [
+            "Yoga",
+            "Hiking",
+            "Cricket",
+            "Swimming",
+            "Basketball"
+        ],
+        "visibleInterests": [
+            "Hiking",
+            "Cricket",
+            "Swimming",
+            "Basketball"
+        ],
+        "hiddenInterests": [
+            "Yoga"
+        ]
+    },
+    {
+        "studentId": "student_0079",
+        "group": "Technology",
+        "interests": [
+            "Travel",
+            "Cloud Computing",
+            "Machine Learning",
+            "Web Development",
+            "Coding",
+            "Cybersecurity",
+            "Robotics"
+        ],
+        "visibleInterests": [
+            "Cloud Computing",
+            "Machine Learning",
+            "Web Development",
+            "Coding",
+            "Cybersecurity",
+            "Robotics"
+        ],
+        "hiddenInterests": [
+            "Travel"
+        ]
+    },
+    {
+        "studentId": "student_0080",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Web Development",
+            "Yoga",
+            "Data Science",
+            "Photography"
+        ],
+        "visibleInterests": [
+            "Web Development",
+            "Yoga",
+            "Data Science",
+            "Photography"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0081",
+        "group": "Sports",
+        "interests": [
+            "Football",
+            "Cricket",
+            "Yoga",
+            "Basketball",
+            "Hiking"
+        ],
+        "visibleInterests": [
+            "Cricket",
+            "Yoga",
+            "Basketball",
+            "Hiking"
+        ],
+        "hiddenInterests": [
+            "Football"
+        ]
+    },
+    {
+        "studentId": "student_0082",
+        "group": "Arts",
+        "interests": [
+            "Cloud Computing",
+            "Dancing",
+            "Singing",
+            "Swimming",
+            "Writing",
+            "Drawing",
+            "Music",
+            "Design"
+        ],
+        "visibleInterests": [
+            "Dancing",
+            "Singing",
+            "Swimming",
+            "Writing",
+            "Drawing",
+            "Music",
+            "Design"
+        ],
+        "hiddenInterests": [
+            "Cloud Computing"
+        ]
+    },
+    {
+        "studentId": "student_0083",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "Machine Learning",
+            "Cybersecurity",
+            "Travel",
+            "Coding",
+            "Cloud Computing"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "Cybersecurity",
+            "Travel",
+            "Coding",
+            "Cloud Computing"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0084",
+        "group": "Technology",
+        "interests": [
+            "Web Development",
+            "Machine Learning",
+            "AI",
+            "Coding",
+            "Cybersecurity"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "AI",
+            "Coding",
+            "Cybersecurity"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    },
+    {
+        "studentId": "student_0085",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "Robotics",
+            "Machine Learning",
+            "Web Development",
+            "Coding"
+        ],
+        "visibleInterests": [
+            "Robotics",
+            "Machine Learning",
+            "Web Development",
+            "Coding"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0086",
+        "group": "Sports",
+        "interests": [
+            "Swimming",
+            "Basketball",
+            "Yoga",
+            "Fitness",
+            "Hiking"
+        ],
+        "visibleInterests": [
+            "Basketball",
+            "Yoga",
+            "Fitness",
+            "Hiking"
+        ],
+        "hiddenInterests": [
+            "Swimming"
+        ]
+    },
+    {
+        "studentId": "student_0087",
+        "group": "Technology",
+        "interests": [
+            "Coding",
+            "Robotics",
+            "Football",
+            "AI"
+        ],
+        "visibleInterests": [
+            "Robotics",
+            "Football",
+            "AI"
+        ],
+        "hiddenInterests": [
+            "Coding"
+        ]
+    },
+    {
+        "studentId": "student_0088",
+        "group": "Sports",
+        "interests": [
+            "Hiking",
+            "Cricket",
+            "Basketball",
+            "Football",
+            "Fitness"
+        ],
+        "visibleInterests": [
+            "Cricket",
+            "Basketball",
+            "Football",
+            "Fitness"
+        ],
+        "hiddenInterests": [
+            "Hiking"
+        ]
+    },
+    {
+        "studentId": "student_0089",
+        "group": "Sports",
+        "interests": [
+            "Yoga",
+            "Football",
+            "Cricket",
+            "Basketball",
+            "Swimming"
+        ],
+        "visibleInterests": [
+            "Football",
+            "Cricket",
+            "Basketball",
+            "Swimming"
+        ],
+        "hiddenInterests": [
+            "Yoga"
+        ]
+    },
+    {
+        "studentId": "student_0090",
+        "group": "Technology",
+        "interests": [
+            "Coding",
+            "Machine Learning",
+            "Robotics",
+            "Fitness",
+            "Cloud Computing",
+            "AI",
+            "Web Development"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "Robotics",
+            "Fitness",
+            "Cloud Computing",
+            "AI",
+            "Web Development"
+        ],
+        "hiddenInterests": [
+            "Coding"
+        ]
+    },
+    {
+        "studentId": "student_0091",
+        "group": "Technology",
+        "interests": [
+            "Cloud Computing",
+            "Coding",
+            "Machine Learning",
+            "Data Science",
+            "Cybersecurity",
+            "AI",
+            "Web Development"
+        ],
+        "visibleInterests": [
+            "Coding",
+            "Machine Learning",
+            "Data Science",
+            "Cybersecurity",
+            "AI",
+            "Web Development"
+        ],
+        "hiddenInterests": [
+            "Cloud Computing"
+        ]
+    },
+    {
+        "studentId": "student_0092",
+        "group": "Technology",
+        "interests": [
+            "Cloud Computing",
+            "Data Science",
+            "AI",
+            "Machine Learning",
+            "Cricket"
+        ],
+        "visibleInterests": [
+            "Data Science",
+            "AI",
+            "Machine Learning",
+            "Cricket"
+        ],
+        "hiddenInterests": [
+            "Cloud Computing"
+        ]
+    },
+    {
+        "studentId": "student_0093",
+        "group": "Sports",
+        "interests": [
+            "Cricket",
+            "Fitness",
+            "Hiking",
+            "Football",
+            "Cooking",
+            "Swimming"
+        ],
+        "visibleInterests": [
+            "Fitness",
+            "Hiking",
+            "Football",
+            "Cooking",
+            "Swimming"
+        ],
+        "hiddenInterests": [
+            "Cricket"
+        ]
+    },
+    {
+        "studentId": "student_0094",
+        "group": "Technology",
+        "interests": [
+            "Data Science",
+            "AI",
+            "Coding"
+        ],
+        "visibleInterests": [
+            "AI",
+            "Coding"
+        ],
+        "hiddenInterests": [
+            "Data Science"
+        ]
+    },
+    {
+        "studentId": "student_0095",
+        "group": "Technology",
+        "interests": [
+            "Coding",
+            "Machine Learning",
+            "Cybersecurity",
+            "Data Science",
+            "Football"
+        ],
+        "visibleInterests": [
+            "Machine Learning",
+            "Cybersecurity",
+            "Data Science",
+            "Football"
+        ],
+        "hiddenInterests": [
+            "Coding"
+        ]
+    },
+    {
+        "studentId": "student_0096",
+        "group": "Technology",
+        "interests": [
+            "Machine Learning",
+            "Data Science",
+            "Coding"
+        ],
+        "visibleInterests": [
+            "Data Science",
+            "Coding"
+        ],
+        "hiddenInterests": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "studentId": "student_0097",
+        "group": "Arts",
+        "interests": [
+            "Fitness",
+            "Drawing",
+            "Design"
+        ],
+        "visibleInterests": [
+            "Drawing",
+            "Design"
+        ],
+        "hiddenInterests": [
+            "Fitness"
+        ]
+    },
+    {
+        "studentId": "student_0098",
+        "group": "Technology",
+        "interests": [
+            "Robotics",
+            "Cybersecurity",
+            "Coding",
+            "Machine Learning"
+        ],
+        "visibleInterests": [
+            "Cybersecurity",
+            "Coding",
+            "Machine Learning"
+        ],
+        "hiddenInterests": [
+            "Robotics"
+        ]
+    },
+    {
+        "studentId": "student_0099",
+        "group": "Lifestyle",
+        "interests": [
+            "Volunteering",
+            "Gaming",
+            "Reading",
+            "Cricket",
+            "Travel",
+            "Chess",
+            "Entrepreneurship",
+            "Music"
+        ],
+        "visibleInterests": [
+            "Gaming",
+            "Reading",
+            "Cricket",
+            "Travel",
+            "Chess",
+            "Entrepreneurship",
+            "Music"
+        ],
+        "hiddenInterests": [
+            "Volunteering"
+        ]
+    },
+    {
+        "studentId": "student_0100",
+        "group": "Sports",
+        "interests": [
+            "Web Development",
+            "Swimming",
+            "Travel"
+        ],
+        "visibleInterests": [
+            "Swimming",
+            "Travel"
+        ],
+        "hiddenInterests": [
+            "Web Development"
+        ]
+    }
+]

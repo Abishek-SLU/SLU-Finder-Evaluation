@@ -1,0 +1,181 @@
+Dataset_Size,Noise_Percentage,Seed,Distribution,Algorithm,Precision_at_5
+1000,10,11,skewed,Random,0.041800000000000004
+1000,10,11,skewed,Jaccard,0.234
+1000,10,11,skewed,Weighted Jaccard,0.2268
+1000,10,11,uniform,Random,0.0274
+1000,10,11,uniform,Jaccard,0.2404
+1000,10,11,uniform,Weighted Jaccard,0.2494
+1000,10,23,skewed,Random,0.03780000000000001
+1000,10,23,skewed,Jaccard,0.2348
+1000,10,23,skewed,Weighted Jaccard,0.2356
+1000,10,23,uniform,Random,0.023200000000000002
+1000,10,23,uniform,Jaccard,0.24659999999999999
+1000,10,23,uniform,Weighted Jaccard,0.24680000000000002
+1000,10,37,skewed,Random,0.0396
+1000,10,37,skewed,Jaccard,0.2266
+1000,10,37,skewed,Weighted Jaccard,0.219
+1000,10,37,uniform,Random,0.0284
+1000,10,37,uniform,Jaccard,0.244
+1000,10,37,uniform,Weighted Jaccard,0.2444
+1000,10,51,skewed,Random,0.0366
+1000,10,51,skewed,Jaccard,0.2504
+1000,10,51,skewed,Weighted Jaccard,0.24720000000000003
+1000,10,51,uniform,Random,0.023200000000000002
+1000,10,51,uniform,Jaccard,0.2192
+1000,10,51,uniform,Weighted Jaccard,0.2212
+1000,10,73,skewed,Random,0.0346
+1000,10,73,skewed,Jaccard,0.2492
+1000,10,73,skewed,Weighted Jaccard,0.2324
+1000,10,73,uniform,Random,0.023
+1000,10,73,uniform,Jaccard,0.25160000000000005
+1000,10,73,uniform,Weighted Jaccard,0.243
+1000,30,11,skewed,Random,0.029400000000000003
+1000,30,11,skewed,Jaccard,0.10280000000000002
+1000,30,11,skewed,Weighted Jaccard,0.0974
+1000,30,11,uniform,Random,0.023
+1000,30,11,uniform,Jaccard,0.098
+1000,30,11,uniform,Weighted Jaccard,0.09680000000000001
+1000,30,23,skewed,Random,0.030600000000000002
+1000,30,23,skewed,Jaccard,0.0864
+1000,30,23,skewed,Weighted Jaccard,0.09060000000000001
+1000,30,23,uniform,Random,0.019
+1000,30,23,uniform,Jaccard,0.10360000000000001
+1000,30,23,uniform,Weighted Jaccard,0.10540000000000001
+1000,30,37,skewed,Random,0.0274
+1000,30,37,skewed,Jaccard,0.1142
+1000,30,37,skewed,Weighted Jaccard,0.10640000000000001
+1000,30,37,uniform,Random,0.016
+1000,30,37,uniform,Jaccard,0.10560000000000001
+1000,30,37,uniform,Weighted Jaccard,0.107
+1000,30,51,skewed,Random,0.027800000000000002
+1000,30,51,skewed,Jaccard,0.10840000000000001
+1000,30,51,skewed,Weighted Jaccard,0.10940000000000001
+1000,30,51,uniform,Random,0.017
+1000,30,51,uniform,Jaccard,0.0898
+1000,30,51,uniform,Weighted Jaccard,0.08760000000000001
+1000,30,73,skewed,Random,0.0246
+1000,30,73,skewed,Jaccard,0.108
+1000,30,73,skewed,Weighted Jaccard,0.1106
+1000,30,73,uniform,Random,0.0178
+1000,30,73,uniform,Jaccard,0.1002
+1000,30,73,uniform,Weighted Jaccard,0.09880000000000001
+100,10,11,skewed,Random,0.042
+100,10,11,skewed,Jaccard,0.154
+100,10,11,skewed,Weighted Jaccard,0.15200000000000002
+100,10,11,uniform,Random,0.022000000000000002
+100,10,11,uniform,Jaccard,0.14800000000000002
+100,10,11,uniform,Weighted Jaccard,0.14
+100,10,23,skewed,Random,0.032
+100,10,23,skewed,Jaccard,0.172
+100,10,23,skewed,Weighted Jaccard,0.172
+100,10,23,uniform,Random,0.022000000000000002
+100,10,23,uniform,Jaccard,0.168
+100,10,23,uniform,Weighted Jaccard,0.17400000000000002
+100,10,37,skewed,Random,0.024000000000000004
+100,10,37,skewed,Jaccard,0.11200000000000002
+100,10,37,skewed,Weighted Jaccard,0.10800000000000001
+100,10,37,uniform,Random,0.018000000000000002
+100,10,37,uniform,Jaccard,0.14200000000000002
+100,10,37,uniform,Weighted Jaccard,0.14400000000000002
+100,10,51,skewed,Random,0.014000000000000002
+100,10,51,skewed,Jaccard,0.14400000000000002
+100,10,51,skewed,Weighted Jaccard,0.14
+100,10,51,uniform,Random,0.02
+100,10,51,uniform,Jaccard,0.15600000000000003
+100,10,51,uniform,Weighted Jaccard,0.14800000000000002
+100,10,73,skewed,Random,0.052000000000000005
+100,10,73,skewed,Jaccard,0.198
+100,10,73,skewed,Weighted Jaccard,0.19
+100,10,73,uniform,Random,0.022000000000000002
+100,10,73,uniform,Jaccard,0.15600000000000003
+100,10,73,uniform,Weighted Jaccard,0.14400000000000002
+100,30,11,skewed,Random,0.018000000000000002
+100,30,11,skewed,Jaccard,0.062
+100,30,11,skewed,Weighted Jaccard,0.064
+100,30,11,uniform,Random,0.03
+100,30,11,uniform,Jaccard,0.094
+100,30,11,uniform,Weighted Jaccard,0.096
+100,30,23,skewed,Random,0.016
+100,30,23,skewed,Jaccard,0.086
+100,30,23,skewed,Weighted Jaccard,0.07600000000000001
+100,30,23,uniform,Random,0.01
+100,30,23,uniform,Jaccard,0.08800000000000001
+100,30,23,uniform,Weighted Jaccard,0.094
+100,30,37,skewed,Random,0.028000000000000004
+100,30,37,skewed,Jaccard,0.106
+100,30,37,skewed,Weighted Jaccard,0.098
+100,30,37,uniform,Random,0.028000000000000004
+100,30,37,uniform,Jaccard,0.114
+100,30,37,uniform,Weighted Jaccard,0.11600000000000002
+100,30,51,skewed,Random,0.024000000000000004
+100,30,51,skewed,Jaccard,0.09200000000000001
+100,30,51,skewed,Weighted Jaccard,0.09
+100,30,51,uniform,Random,0.006000000000000001
+100,30,51,uniform,Jaccard,0.084
+100,30,51,uniform,Weighted Jaccard,0.08200000000000002
+100,30,73,skewed,Random,0.022000000000000002
+100,30,73,skewed,Jaccard,0.086
+100,30,73,skewed,Weighted Jaccard,0.08800000000000001
+100,30,73,uniform,Random,0.026000000000000002
+100,30,73,uniform,Jaccard,0.08800000000000001
+100,30,73,uniform,Weighted Jaccard,0.08800000000000001
+500,10,11,skewed,Random,0.040400000000000005
+500,10,11,skewed,Jaccard,0.2144
+500,10,11,skewed,Weighted Jaccard,0.2172
+500,10,11,uniform,Random,0.0248
+500,10,11,uniform,Jaccard,0.1932
+500,10,11,uniform,Weighted Jaccard,0.202
+500,10,23,skewed,Random,0.0436
+500,10,23,skewed,Jaccard,0.208
+500,10,23,skewed,Weighted Jaccard,0.2068
+500,10,23,uniform,Random,0.030400000000000003
+500,10,23,uniform,Jaccard,0.2288
+500,10,23,uniform,Weighted Jaccard,0.224
+500,10,37,skewed,Random,0.037200000000000004
+500,10,37,skewed,Jaccard,0.20520000000000002
+500,10,37,skewed,Weighted Jaccard,0.2
+500,10,37,uniform,Random,0.0256
+500,10,37,uniform,Jaccard,0.2192
+500,10,37,uniform,Weighted Jaccard,0.2204
+500,10,51,skewed,Random,0.040400000000000005
+500,10,51,skewed,Jaccard,0.2176
+500,10,51,skewed,Weighted Jaccard,0.2192
+500,10,51,uniform,Random,0.0284
+500,10,51,uniform,Jaccard,0.18120000000000003
+500,10,51,uniform,Weighted Jaccard,0.18
+500,10,73,skewed,Random,0.034
+500,10,73,skewed,Jaccard,0.2324
+500,10,73,skewed,Weighted Jaccard,0.2308
+500,10,73,uniform,Random,0.0324
+500,10,73,uniform,Jaccard,0.2632
+500,10,73,uniform,Weighted Jaccard,0.2672
+500,30,11,skewed,Random,0.0296
+500,30,11,skewed,Jaccard,0.1068
+500,30,11,skewed,Weighted Jaccard,0.1024
+500,30,11,uniform,Random,0.024
+500,30,11,uniform,Jaccard,0.0936
+500,30,11,uniform,Weighted Jaccard,0.088
+500,30,23,skewed,Random,0.027200000000000002
+500,30,23,skewed,Jaccard,0.0776
+500,30,23,skewed,Weighted Jaccard,0.0788
+500,30,23,uniform,Random,0.0172
+500,30,23,uniform,Jaccard,0.086
+500,30,23,uniform,Weighted Jaccard,0.09
+500,30,37,skewed,Random,0.022
+500,30,37,skewed,Jaccard,0.1136
+500,30,37,skewed,Weighted Jaccard,0.106
+500,30,37,uniform,Random,0.018
+500,30,37,uniform,Jaccard,0.1072
+500,30,37,uniform,Weighted Jaccard,0.10560000000000001
+500,30,51,skewed,Random,0.0244
+500,30,51,skewed,Jaccard,0.098
+500,30,51,skewed,Weighted Jaccard,0.09240000000000001
+500,30,51,uniform,Random,0.016800000000000002
+500,30,51,uniform,Jaccard,0.0888
+500,30,51,uniform,Weighted Jaccard,0.0892
+500,30,73,skewed,Random,0.025200000000000004
+500,30,73,skewed,Jaccard,0.1004
+500,30,73,skewed,Weighted Jaccard,0.10160000000000001
+500,30,73,uniform,Random,0.0164
+500,30,73,uniform,Jaccard,0.098
+500,30,73,uniform,Weighted Jaccard,0.0984
